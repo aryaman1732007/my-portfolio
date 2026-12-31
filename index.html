@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aryaman's engineering portfolio: electronics, web development, MATLAB coursework and computer fundamentals.">
+  <meta name="theme-color" content="#10171c">
+  <title>Aryaman | ECE Student &amp; Developer</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="#home" aria-label="Aryaman home"><span class="monogram" aria-hidden="true">A.</span> Aryaman<span class="dot">.</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a><a href="#work">Coursework</a><a href="#skills">Skills</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch to light theme" aria-pressed="false" id="theme-toggle"><span aria-hidden="true" id="theme-icon">☀</span><span id="theme-label">Light</span></button>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ELECTRONICS &amp; COMMUNICATION ENGINEERING</p>
+        <h1>Learning to build<br>things that <em>work.</em></h1>
+        <p class="intro">Hi, I'm Aryaman — a B.Tech ECE student at the Faculty of Technology, University of Delhi. I’m exploring the intersection of electronics, programming and practical engineering.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my coursework <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/aryaman1732007">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Engineering interests">
+        <div class="board-top"><span>FIELD NOTES</span><span class="board-indicator">●</span></div>
+        <div class="circuit" aria-hidden="true">
+          <div class="trace t1"></div><div class="trace t2"></div><div class="trace t3"></div><div class="trace t4"></div>
+          <div class="chip"><span>ECE</span><small>LEARN / BUILD</small></div>
+          <div class="terminal a"></div><div class="terminal b"></div><div class="terminal c"></div><div class="terminal d"></div>
+        </div>
+        <div class="board-bottom"><div><strong>Hardware</strong><small>Electronics fundamentals</small></div><div><strong>Software</strong><small>Web &amp; MATLAB</small></div></div>
+      </aside>
+    </section>
+    <section id="about" class="about band">
+      <div>
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Curiosity meets engineering.</h2>
+      </div>
+      <div><p>I’m building a foundation in computer fundamentals, web development and circuit diagram reading through coursework and hands-on learning.</p>
+        <dl class="education"><div><dt>Program</dt><dd>B.Tech · ECE</dd></div><div><dt>Institution</dt><dd>Faculty of Technology, University of Delhi</dd></div><div><dt>Section</dt><dd>A1</dd></div></dl>
+      </div>
+    </section>
+    <section id="work" class="work">
+      <div class="section-head"><div><p class="eyebrow">ACADEMIC WORK</p><h2>Projects &amp; coursework</h2></div><p>Eight coursework activities from my original portfolio, grouped by discipline.</p></div>
+      <div class="filters" aria-label="Filter coursework">
+        <button class="filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="software" aria-pressed="false">Software &amp; web</button>
+        <button class="filter" type="button" data-filter="ai" aria-pressed="false">MATLAB &amp; AI</button>
+        <button class="filter" type="button" data-filter="fundamentals" aria-pressed="false">Fundamentals</button>
+      </div>
+      <p id="result-count" class="sr-only" aria-live="polite">Showing all 8 activities.</p>
+      <div class="projects">
+        <article class="project featured" data-category="software"><div class="project-top"><span class="category">WEB DEVELOPMENT</span><span class="project-symbol" aria-hidden="true">&lt;/&gt;</span></div><h3>Personal portfolio website</h3><p>Building a webpage using HTML and CSS. This repository contains the portfolio source.</p><a class="project-link" href="https://github.com/aryaman1732007/my-portfolio">View source <span aria-hidden="true">↗</span></a><small>Coursework · Job 6</small></article>
+        <article class="project" data-category="ai"><div class="project-top"><span class="category">MATLAB &amp; AI</span><span class="project-symbol" aria-hidden="true">∿</span></div><h3>NARX model exploration</h3><p>Coursework exploring MATLAB for AI applications using a nonlinear autoregressive model with exogenous inputs.</p><small>Coursework · Job 7</small></article>
+        <article class="project" data-category="fundamentals"><div class="project-top"><span class="category">HARDWARE</span><span class="project-symbol" aria-hidden="true">▦</span></div><h3>Computer assembly</h3><p>Assembly and disassembly of computer hardware to learn how components fit together.</p><small>Coursework · Job 8</small></article>
+        <article class="project" data-category="ai"><div class="project-top"><span class="category">AI TOOLS</span><span class="project-symbol" aria-hidden="true">✳</span></div><h3>AI across domains</h3><p>Exploring the use of different AI tools across various application domains.</p><small>Coursework · Job 2</small></article>
+        <article class="project" data-category="fundamentals"><div class="project-top"><span class="category">COMPUTING</span><span class="project-symbol" aria-hidden="true">⌘</span></div><h3>History of computers</h3><p>Studying the origin and evolution of computing systems.</p><small>Coursework · Job 1</small></article>
+        <article class="project" data-category="fundamentals"><div class="project-top"><span class="category">PROBLEM SOLVING</span><span class="project-symbol" aria-hidden="true">↳</span></div><h3>Flowchart design</h3><p>Representing processes and logical steps using flowcharts.</p><small>Coursework · Job 3</small></article>
+        <article class="project" data-category="software"><div class="project-top"><span class="category">DOCUMENTATION</span><span class="project-symbol" aria-hidden="true">▤</span></div><h3>Technical documentation</h3><p>Using Microsoft Word to write a chapter and PowerPoint to create presentation material.</p><small>Coursework · Job 4</small></article>
+        <article class="project" data-category="software"><div class="project-top"><span class="category">SOFTWARE SETUP</span><span class="project-symbol" aria-hidden="true">↓</span></div><h3>Engineering software setup</h3><p>Installing MATLAB and Microsoft Office as part of computer fundamentals coursework.</p><small>Coursework · Job 5</small></article>
+      </div>
+    </section>
+    <section id="skills" class="skills band">
+      <div><p class="eyebrow">SKILLS &amp; TOOLS</p><h2>My learning toolkit.</h2><p>Foundations I am developing through my engineering studies.</p></div>
+      <div class="skill-list">
+        <div><h3>Web &amp; computing</h3><p>HTML · CSS · Computer fundamentals</p></div>
+        <div><h3>Engineering</h3><p>Circuit diagram reading · MATLAB coursework · Computer hardware</p></div>
+        <div><h3>Communication</h3><p>Microsoft Word · PowerPoint · Flowcharts</p></div>
+      </div>
+    </section>
+    <section class="contact" id="contact"><div><p class="eyebrow">CONNECT</p><h2>Let’s keep learning.</h2><p>Follow my projects and progress on GitHub.</p></div><a class="button primary" href="https://github.com/aryaman1732007">Find me on GitHub <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="shell footer"><span>Aryaman · B.Tech ECE</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
